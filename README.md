@@ -2,10 +2,11 @@
 
 [![Build](https://github.com/ProgrammiererEFZ/code-gschpaenli/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ProgrammiererEFZ/code-gschpaenli/actions/workflows/build.yml)
 [![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
-<!-- After the first Marketplace upload, add (replace MARKETPLACE_ID with the numeric id from the plugin page URL):
-[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
--->
+[![Version](https://img.shields.io/jetbrains/plugin/v/36139.svg)](https://plugins.jetbrains.com/plugin/36139-code-gschpaenli)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/36139.svg)](https://plugins.jetbrains.com/plugin/36139-code-gschpaenli)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/36139.svg)](https://plugins.jetbrains.com/plugin/36139-code-gschpaenli/reviews)
+
+[![Get from JetBrains Marketplace](https://img.shields.io/badge/Get%20from-JetBrains%20Marketplace-000000?style=for-the-badge&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/36139-code-gschpaenli)
 
 Little pets that live **on your JetBrains IDE itself**, with no extra tool window. They walk along the window header
 and the status bar, nap on top of tool windows, climb up and down tool window borders, jump between surfaces, and chase
@@ -63,8 +64,11 @@ To hide all pets, untick **Tools | Code Gschpänli | Show Pets**. Pets also paus
 
 ## Install
 
-1. Build the plugin (below), or download the ZIP attached to a [GitHub release](https://github.com/ProgrammiererEFZ/code-gschpaenli/releases).
-2. In the IDE, open *Settings | Plugins*, click the gear icon, choose *Install Plugin from Disk...*, and select the zip.
+1. In the IDE, open *Settings | Plugins | Marketplace*, search for **Code Gschpaenli** and click *Install*, or use the
+   [JetBrains Marketplace page](https://plugins.jetbrains.com/plugin/36139-code-gschpaenli).
+2. Or install a ZIP by hand: build the plugin (below) or download the ZIP attached to a
+   [GitHub release](https://github.com/ProgrammiererEFZ/code-gschpaenli/releases), then open *Settings | Plugins*, click the gear
+   icon, choose *Install Plugin from Disk...*, and select the zip.
 
 ## Build and run
 
