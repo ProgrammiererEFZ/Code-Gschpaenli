@@ -4,6 +4,18 @@
 
 ## [Unreleased]
 
+### Added
+
+- 20 more pixel-art species: badger (digs and flicks dirt behind it), panda (chews bamboo), raccoon, tiger cub,
+  giraffe calf, skunk (does a warning handstand), peacock (fans its train), gecko (licks its own eye),
+  guinea pig (popcorns), snake, hamster (stuffs its cheeks), lion cub, zebra foal, rhino calf, baby crocodile (yawns),
+  swan, raven (carries a gold coin), capuchin monkey (eats a banana), wombat and kiwi, each in several colours.
+
+### Changed
+
+- The pixel-art gallery image shows all 70 pixel-art species.
+- Pet names: replaced names taken from films, TV, games, books and brands, and every species now has its own names.
+
 ## [0.1.4] - 2026-11-17
 
 ### Added
