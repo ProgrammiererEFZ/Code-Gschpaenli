@@ -77,7 +77,7 @@ public final class PixelRenderer {
             g2.setRenderingHint(RenderingHints.KEY_RENDERING, RenderingHints.VALUE_RENDER_SPEED);
             g2.translate(Math.round(x), Math.round(groundY));
             if (pose == Pose.CLIMB || pose == Pose.CLIMB_DOWN) {
-                // same convention as the vector renderer: feet against the wall at (x, groundY), head up or down
+                // feet against the wall at (x, groundY), head up or down; faceRight means the wall is to the right
                 boolean down = pose == Pose.CLIMB_DOWN;
                 g2.rotate(faceRight ? -Math.PI / 2 : Math.PI / 2);
                 if (faceRight == down) g2.scale(-1, 1);

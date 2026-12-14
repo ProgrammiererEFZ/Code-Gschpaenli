@@ -15,10 +15,9 @@
   number. The settings list your custom pets with a preview and can delete them or open the folder.
 - A guide to making pets, by hand or with an AI assistant, with the file format, drawing tips and a template:
   [docs/custom-pets.md](https://github.com/ProgrammiererEFZ/code-gschpaenli/blob/main/docs/custom-pets.md).
-- 11 more pixel-art species: koala (a pixel-art one next to the cartoon koala), armadillo (rolls into a ball), beaver,
-  polar bear cub (belly-slides), octopus (puffs ink when it falls), caterpillar (sleeps in a cocoon), alpaca, wolf pup
-  (howls), ring-tailed lemur, mole (tunnels through dirt mounds) and baby dragon (puffs smoke rings), each in several
-  colours.
+- 11 more pixel-art species: koala, armadillo (rolls into a ball), beaver, polar bear cub (belly-slides), octopus
+  (puffs ink when it falls), caterpillar (sleeps in a cocoon), alpaca, wolf pup (howls), ring-tailed lemur, mole
+  (tunnels through dirt mounds) and baby dragon (puffs smoke rings), each in several colours.
 
 ### Changed
 
@@ -34,8 +33,6 @@
 
 ### Changed
 
-- Pixel art is now the default style: Adopt a Pet opens on the pixel-art pets, and first-time users get an orange
-  pixel-art cat. Cartoon pets are still one click away in the Style box.
 - The pixel-art gallery image shows all 39 pixel-art species.
 
 ### Fixed
@@ -52,15 +49,13 @@
 
 - Pets that live on the IDE window itself: they walk along the window header and status bar, nap on tool windows,
   climb tool window borders, jump between surfaces and chase balls you throw.
-- Two art styles: smooth cartoon pets (cat, dog, fox, bunny, panda, raccoon, hamster, pig) and pixel-art pets
-  (cat, dog, duck, frog, hedgehog, penguin, mouse, turtle), each in several colours.
+- Pixel-art pets: cat, dog, duck, frog, hedgehog, penguin, mouse and turtle, each in several colours.
 - Random visitors that drop by and leave again, on by default with 1 to 3 at a time.
 - Right-click menu on every pet: Pet, Play Ball, Follow Me, Take a Nap / Wake Up, Stay / Free to Roam, Rename...,
   Color, Adopt (visitors) and Leave. An adopted pet that leaves comes back at the next IDE start or with Roll Call.
 - Settings page with size, speed, activity, name tags, visitors and which IDE parts pets may walk on.
-- New species: cartoon koala (big fluffy ears and nose), sheep (woolly fleece and cap) and lion (mane and tufted
-  tail), and pixel-art owl (blinks, cocks its head, hops and flaps its wings), squirrel (bounds along in hops, sits up
-  to nibble an acorn, sleeps under its bushy tail), ladybug and seal (galumphs along, belly-slides when running).
+- New species: owl (blinks, cocks its head, hops and flaps its wings), squirrel (bounds along in hops, sits up to
+  nibble an acorn, sleeps under its bushy tail), ladybug and seal (galumphs along, belly-slides when running).
 - More pixel-art species: chicken, axolotl, parrot, cockatoo (crest fans up when excited), bee, crab, snail, bat,
   ocelot and otter, each in several colours.
 
@@ -70,7 +65,6 @@
 
 ### Fixed
 
-- Cartoon pets' near legs are drawn in front of the light belly and coat markings instead of disappearing behind them.
 - Throwing a ball while the previous one was still around could show both balls at once when the animation was
   paused, e.g. because the Find Action popup had focus.
 

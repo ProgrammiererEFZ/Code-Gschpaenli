@@ -20,10 +20,7 @@ Works in IntelliJ-based IDEs 2025.2 and newer (IntelliJ IDEA, PhpStorm, PyCharm,
 
 ## Features
 
-- **Two art styles**
-  - *Pixel art* (the default): hand-made sprites of a cat, dog, duck, frog, hedgehog, penguin, mouse, turtle, owl, squirrel, ladybug, seal, chicken, axolotl, parrot, cockatoo, bee, crab, snail, bat, ocelot, otter, fox, bunny, red panda, sloth, flamingo, goat, cow, pony, fawn, hippo, elephant, kangaroo, platypus, chameleon, puffin, toucan, meerkat, koala, armadillo, beaver, polar bear, octopus, caterpillar, alpaca, wolf, lemur, mole and dragon
-  - *Cartoon*: smooth, procedurally drawn cat, dog, fox, bunny, panda, raccoon, hamster, pig, koala, sheep and lion
-  - Every species comes in several colours.
+- **50 pixel-art pets:** hand-made sprites of a cat, dog, duck, frog, hedgehog, penguin, mouse, turtle, owl, squirrel, ladybug, seal, chicken, axolotl, parrot, cockatoo, bee, crab, snail, bat, ocelot, otter, fox, bunny, red panda, sloth, flamingo, goat, cow, pony, fawn, hippo, elephant, kangaroo, platypus, chameleon, puffin, toucan, meerkat, koala, armadillo, beaver, polar bear, octopus, caterpillar, alpaca, wolf, lemur, mole and dragon. Every species comes in several colours.
 - **Custom pets:** draw your own pixel-art pets in a simple text format (or let an AI assistant draw them) and import
   them with **Tools | Code Gschpänli | Import Custom Pets...**. They get their own *Custom* group, and can be adopted
   and visit like the others. See [docs/custom-pets.md](docs/custom-pets.md) for the format and how to make a pet.
@@ -50,15 +47,13 @@ Works in IntelliJ-based IDEs 2025.2 and newer (IntelliJ IDEA, PhpStorm, PyCharm,
   - name tags on/off
   - pause while the IDE is in the background
   - which IDE parts pets may walk on
-  - visitors (range, which art styles)
+  - visitors (range, and whether custom pets visit too)
   - your adopted pets
   - your custom pets: import, preview, delete, open the folder
 - **Tools | Code Gschpänli** menu: Adopt a Pet, Import Custom Pets, Throw Ball, Roll Call (also calls back pets that left for now),
   Show Pets, Show Name Tags, Random Visitors, Remove Pet, Remove All Pets
 
-| Pixel-art pets | Cartoon pets |
-| --- | --- |
-| ![All 50 pixel-art pets](docs/pixel-pets.png) | ![All 11 cartoon pets](docs/cartoon-pets.png) |
+![All 50 pixel-art pets](docs/pixel-pets.png)
 
 To hide all pets, untick **Tools | Code Gschpänli | Show Pets**. Pets also pause while *File | Power Save Mode* is on. The plugin collects no data and makes no network requests.
 
@@ -130,8 +125,8 @@ All paths are under `src/main/java/io/github/programmiererefz/codegschpaenli/`.
 | Frame tracking and the animation timer. It runs at 60 fps while something moves and idles at 2 fps otherwise. On Windows it asks for 1 ms timer resolution while animating, because the default ~15.6 ms clock tick makes 60 fps stutter. | `overlay/PetOverlays.java`, `overlay/TimerResolution.java` |
 | Surface and wall detection. It matches IDE classes by simple class name, including superclasses, so it never links against internal API. | `overlay/SurfaceScanner.java` |
 | Simulation: walking, jumping, climbing, falling, the ball, visitors arriving and leaving. Pure Java, so it can be tested headless. | `world/World.java` |
-| Vector renderer for the cartoon pets | `render/PetRenderer.java` |
 | Pixel sprites, as character grids mapped to palette slots | `pixel/Pixel*.java` |
+| Hearts, name tags and the ball, drawn over the pets | `render/PetRenderer.java` |
 
 ## Known limitations
 

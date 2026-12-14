@@ -128,7 +128,7 @@ intellijPlatformTesting {
 // Development helpers for the sandbox IDE:
 //   ./gradlew runIde -PopenProject=<dir>          opens a project directly
 //   ./gradlew runIde -PpetsDebugDir=<dir>         writes periodic window snapshots (PNG) + surface dumps there
-//                    -PpetsDebugKinds=KOALA,PIXEL_OWL,...  with petsDebugDir: seed exactly these species, no visitors/name tags
+//                    -PpetsDebugKinds=PIXEL_KOALA,PIXEL_OWL,...  with petsDebugDir: seed exactly these species, no visitors/name tags
 //                    -PpetsDebugWindowSize=1280x800        with petsDebugDir: resize the window content to that size
 //                    -PpetsDebugToolWindow=Terminal        with petsDebugDir: tool window to open (default Problems View)
 //                    -PpetsDebugOpenFile=src/Main.java     with petsDebugDir: file to show in the editor

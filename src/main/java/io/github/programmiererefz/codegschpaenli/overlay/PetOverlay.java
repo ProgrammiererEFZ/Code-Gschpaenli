@@ -370,7 +370,6 @@ final class PetOverlay extends JComponent {
         Rectangle clip = g.getClipBounds();
         double size = world.petSize();
         double h = world.petHeight();
-        double pxPerUnit = size / PetRenderer.UNIT_LENGTH;
 
         Ball b = world.ball();
         if (b != null && (clip == null || clip.intersects(ballRect(b)))) {
@@ -388,11 +387,7 @@ final class PetOverlay extends JComponent {
                 gp.setComposite(java.awt.AlphaComposite.getInstance(java.awt.AlphaComposite.SRC_OVER,
                         (float) Math.max(0, Math.min(1, p.fade))));
             }
-            if (p.kind.isPixel()) {
-                PixelRenderer.paint(gp, p.kind, p.palette, st, p.x, p.y, size, p.faceRight);
-            } else {
-                PetRenderer.paint(gp, p.kind, p.palette, st, p.x, p.y, pxPerUnit, p.faceRight);
-            }
+            PixelRenderer.paint(gp, p.kind, p.palette, st, p.x, p.y, size, p.faceRight);
             if (gp != g2) gp.dispose();
             if (p.behavior == Pet.Behavior.SLEEP) {
                 PetRenderer.paintZzz(g2, p.x + (p.faceRight ? -size * 0.1 : -size * 0.3), p.y - h * 0.55,

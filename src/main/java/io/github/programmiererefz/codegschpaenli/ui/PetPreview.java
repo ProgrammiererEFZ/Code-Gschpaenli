@@ -63,11 +63,7 @@ public final class PetPreview extends JComponent {
         g2.fillRect(JBUI.scale(8), (int) ground, getWidth() - JBUI.scale(16), JBUI.scale(2));
         double phase = t * (pose == Pose.RUN ? 13 : 6);
         PetRenderer.State s = new PetRenderer.State(pose, t, phase, 0, ((int) (t * 10)) % 37 == 0, false, false);
-        if (kind.isPixel()) {
-            PixelRenderer.paint(g2, kind, palette, s, getWidth() / 2.0, ground, px * PetRenderer.UNIT_LENGTH, true);
-        } else {
-            PetRenderer.paint(g2, kind, palette, s, getWidth() / 2.0, ground, px, true);
-        }
+        PixelRenderer.paint(g2, kind, palette, s, getWidth() / 2.0, ground, px * PetRenderer.UNIT_LENGTH, true);
         if (pose == Pose.SLEEP) {
             PetRenderer.paintZzz(g2, getWidth() / 2.0 + px * 10, ground - px * 12, px * 7, t, JBColor.foreground());
         }
