@@ -156,6 +156,7 @@ public final class PetKind {
     public static final PetKind PIXEL_PEACOCK = new PetKind("PIXEL_PEACOCK", "Peacock", Group.PIXEL, null, io.github.programmiererefz.codegschpaenli.pixel.PixelArt.peacockPalettes());
     public static final PetKind PIXEL_GECKO = new PetKind("PIXEL_GECKO", "Gecko", Group.PIXEL, null, io.github.programmiererefz.codegschpaenli.pixel.PixelArt.geckoPalettes());
     public static final PetKind PIXEL_GUINEA_PIG = new PetKind("PIXEL_GUINEA_PIG", "Guinea pig", Group.PIXEL, null, io.github.programmiererefz.codegschpaenli.pixel.PixelArt.guineaPigPalettes());
+    public static final PetKind PIXEL_SNAKE = new PetKind("PIXEL_SNAKE", "Snake", Group.PIXEL, null, io.github.programmiererefz.codegschpaenli.pixel.PixelArt.snakePalettes());
 
     /** The built-in species in menu order: cartoon pets, then pixel-art pets. */
     private static final List<PetKind> BUILT_IN = List.of(
@@ -167,7 +168,7 @@ public final class PetKind {
             PIXEL_KANGAROO, PIXEL_PLATYPUS, PIXEL_CHAMELEON, PIXEL_PUFFIN, PIXEL_TOUCAN, PIXEL_MEERKAT, PIXEL_KOALA,
             PIXEL_ARMADILLO, PIXEL_BEAVER, PIXEL_POLAR_BEAR, PIXEL_OCTOPUS, PIXEL_CATERPILLAR, PIXEL_ALPACA,
             PIXEL_WOLF, PIXEL_LEMUR, PIXEL_MOLE, PIXEL_DRAGON, PIXEL_BADGER, PIXEL_PANDA, PIXEL_RACCOON, PIXEL_TIGER,
-            PIXEL_GIRAFFE, PIXEL_SKUNK, PIXEL_PEACOCK, PIXEL_GECKO, PIXEL_GUINEA_PIG);
+            PIXEL_GIRAFFE, PIXEL_SKUNK, PIXEL_PEACOCK, PIXEL_GECKO, PIXEL_GUINEA_PIG, PIXEL_SNAKE);
 
     /**
      * The art styles, in the order the adopt dialog offers them: hand-made pixel-art pets (the default), smooth vector
