@@ -84,6 +84,7 @@ public final class PixelArt {
             case "PIXEL_ZEBRA" -> PixelZebra.SHEET;
             case "PIXEL_RHINO" -> PixelRhino.SHEET;
             case "PIXEL_CROCODILE" -> PixelCrocodile.SHEET;
+            case "PIXEL_SWAN" -> PixelSwan.SHEET;
             default -> null;
         };
     }
@@ -346,5 +347,9 @@ public final class PixelArt {
 
     public static List<Palette> crocodilePalettes() {
         return PixelCrocodile.palettes();
+    }
+
+    public static List<Palette> swanPalettes() {
+        return PixelSwan.palettes();
     }
 }
