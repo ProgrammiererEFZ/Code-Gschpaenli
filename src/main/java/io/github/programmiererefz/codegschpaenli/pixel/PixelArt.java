@@ -88,6 +88,7 @@ public final class PixelArt {
             case "PIXEL_RAVEN" -> PixelRaven.SHEET;
             case "PIXEL_MONKEY" -> PixelMonkey.SHEET;
             case "PIXEL_WOMBAT" -> PixelWombat.SHEET;
+            case "PIXEL_KIWI" -> PixelKiwi.SHEET;
             default -> null;
         };
     }
@@ -366,5 +367,9 @@ public final class PixelArt {
 
     public static List<Palette> wombatPalettes() {
         return PixelWombat.palettes();
+    }
+
+    public static List<Palette> kiwiPalettes() {
+        return PixelKiwi.palettes();
     }
 }
