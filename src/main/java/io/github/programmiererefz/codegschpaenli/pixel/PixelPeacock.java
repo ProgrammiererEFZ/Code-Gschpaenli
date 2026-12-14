@@ -24,7 +24,7 @@ final class PixelPeacock {
     private PixelPeacock() {}
 
     private static final String[] STAND = {
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -43,7 +43,7 @@ final class PixelPeacock {
     };
 
     private static final String[] STAND_BLINK = {
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -63,7 +63,7 @@ final class PixelPeacock {
 
     private static final String[] STAND_CREST = {
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "...............OBBBO",
             "..............OWWBBO",
             "..............OBBKBN",
@@ -81,7 +81,7 @@ final class PixelPeacock {
     };
 
     private static final String[] STAND_LOOK = {
-            "..............B.B.B.",
+            ".............OBOBOBO",
             "...............OOO..",
             "..............OBBBO.",
             "..............OBBWWO",
@@ -100,7 +100,7 @@ final class PixelPeacock {
     };
 
     private static final String[] STAND_LOOK_BLINK = {
-            "..............B.B.B.",
+            ".............OBOBOBO",
             "...............OOO..",
             "..............OBBBO.",
             "..............OBBWWO",
@@ -120,7 +120,7 @@ final class PixelPeacock {
 
     private static final String[] WALK_1 = {
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -138,7 +138,7 @@ final class PixelPeacock {
     };
 
     private static final String[] WALK_2 = {
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -158,7 +158,7 @@ final class PixelPeacock {
 
     private static final String[] WALK_3 = {
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -176,7 +176,7 @@ final class PixelPeacock {
     };
 
     private static final String[] WALK_4 = {
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -197,7 +197,7 @@ final class PixelPeacock {
     private static final String[] RUN_1 = {
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -216,7 +216,7 @@ final class PixelPeacock {
     private static final String[] RUN_2 = {
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -234,7 +234,7 @@ final class PixelPeacock {
 
     private static final String[] RUN_3 = {
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -254,7 +254,7 @@ final class PixelPeacock {
     private static final String[] RUN_4 = {
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -273,7 +273,7 @@ final class PixelPeacock {
     private static final String[] SIT_A = {
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -292,7 +292,7 @@ final class PixelPeacock {
     private static final String[] SIT_BLINK = {
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -312,7 +312,7 @@ final class PixelPeacock {
             "....................",
             "....................",
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "...............OBBBO",
             "..............OWWBBO",
             "..............OBBKBN",
@@ -330,7 +330,7 @@ final class PixelPeacock {
     private static final String[] SIT_LOOK = {
             "....................",
             "....................",
-            "..............B.B.B.",
+            ".............OBOBOBO",
             "...............OOO..",
             "..............OBBBO.",
             "..............OBBWWO",
@@ -353,7 +353,7 @@ final class PixelPeacock {
             "....................",
             "....................",
             "....................",
-            "..........B.B.B.....",
+            ".........OBOBOBO....",
             "...........OOO......",
             "..........OBBBOOOO..",
             "..........OBBWWOBBO.",
@@ -373,7 +373,7 @@ final class PixelPeacock {
             "....................",
             "....................",
             "....................",
-            "..........B.B.B.....",
+            ".........OBOBOBO....",
             "...........OOO.OOO..",
             "..........OBBBO.BBO.",
             "..........OBBWWOBBBO",
@@ -385,7 +385,7 @@ final class PixelPeacock {
     };
 
     private static final String[] JUMP_A = {
-            ".......OOOOO...B.B.B",
+            ".......OOOOO..OBOBOB",
             ".....OOAAAAAOO..OOO.",
             "....OAAAATAAAAOOBBBO",
             "...OAATATYTATAOWWBBO",
@@ -404,7 +404,7 @@ final class PixelPeacock {
     };
 
     private static final String[] FALL_A = {
-            "..O....OO......B.B.B",
+            "..O....OO.....OBOBOB",
             ".OTO..OLLO......OOO.",
             "OTYTO.OLELO....OBBBO",
             ".OTAO..OLELO..OWWBBO",
@@ -424,7 +424,7 @@ final class PixelPeacock {
 
     private static final String[] FALL_B = {
             "....O...............",
-            "...OTO.........B.B.B",
+            "...OTO........OBOBOB",
             "..OTYTO........OBBBO",
             "...OTAO.......OWWBBO",
             ".O..OOAO......OBBKBN",
@@ -442,7 +442,7 @@ final class PixelPeacock {
     };
 
     private static final String[] HELD_A = {
-            "...............B.B.B",
+            "..............OBOBOB",
             "................OOO.",
             "...............OBBBO",
             "..............OWWBBO",
@@ -462,7 +462,7 @@ final class PixelPeacock {
 
     private static final String[] HELD_B = {
             "....................",
-            "...............B.B.B",
+            "..............OBOBOB",
             "...............OBBBO",
             "..............OWWBBO",
             "..............OBBKBN",
