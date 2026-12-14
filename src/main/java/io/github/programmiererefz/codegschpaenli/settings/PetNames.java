@@ -82,6 +82,7 @@ public final class PetNames {
     private static final List<String> SNAKE = List.of("Noodle", "Slinky", "Hiss", "Zigzag", "Monty", "Sssyntax", "Wiggle");
     private static final List<String> ZEBRA = List.of("Zuri", "Barcode", "Pyjama", "Humbug", "Zed", "Dash", "Zeb");
     private static final List<String> RHINO = List.of("Nubbin", "Kifaru", "Clay", "Bumper", "Thandi", "Rumbler", "Wallop");
+    private static final List<String> CROCODILE = List.of("Snappy", "Chomp", "Bask", "Mangrove", "Nilo", "Toothy", "Bayou");
 
     private PetNames() {
     }
@@ -154,6 +155,7 @@ public final class PetNames {
             case "SNAKE" -> SNAKE;
             case "ZEBRA" -> ZEBRA;
             case "RHINO" -> RHINO;
+            case "CROCODILE" -> CROCODILE;
             default -> COMMON;
         };
         ThreadLocalRandom r = ThreadLocalRandom.current();
@@ -230,6 +232,7 @@ public final class PetNames {
             case "SNAKE" -> "*flicks tongue* Sss! I tasted the air: smells like a missing semicolon.";
             case "ZEBRA" -> "*flicks big ears* Black on white or white on black? Either way, I'm a fan of dark mode.";
             case "RHINO" -> "*snorts and paws the ground* Point me at the blocker. Thick skin, tiny horn, zero hesitation.";
+            case "CROCODILE" -> "*opens a mouth full of tiny teeth* Just sunbathing! I only snap at bugs.";
             default -> "Hello!";
         };
     }
