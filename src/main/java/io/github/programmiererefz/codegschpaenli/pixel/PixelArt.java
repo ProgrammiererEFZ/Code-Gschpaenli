@@ -77,6 +77,7 @@ public final class PixelArt {
             case "PIXEL_SKUNK" -> PixelSkunk.SHEET;
             case "PIXEL_PEACOCK" -> PixelPeacock.SHEET;
             case "PIXEL_GECKO" -> PixelGecko.SHEET;
+            case "PIXEL_GUINEA_PIG" -> PixelGuineaPig.SHEET;
             default -> null;
         };
     }
@@ -311,5 +312,9 @@ public final class PixelArt {
 
     public static List<Palette> geckoPalettes() {
         return PixelGecko.palettes();
+    }
+
+    public static List<Palette> guineaPigPalettes() {
+        return PixelGuineaPig.palettes();
     }
 }

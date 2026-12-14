@@ -78,6 +78,7 @@ public final class PetNames {
     private static final List<String> SKUNK = List.of("Pepper", "Stripe", "Petunia", "Domino", "Whiffy", "Magpie", "Sage");
     private static final List<String> PEACOCK = List.of("Indigo", "Sapphire", "Jewel", "Strut", "Opal", "Plume", "Argus");
     private static final List<String> GECKO = List.of("Sticky", "Freckles", "Leo", "Pad Thai", "Wally", "Lickety", "Nugget");
+    private static final List<String> GUINEA_PIG = List.of("Popcorn", "Wheeky", "Pumpkin", "Patches", "Timothy", "Biscotti", "Haystack");
 
     private PetNames() {
     }
@@ -146,6 +147,7 @@ public final class PetNames {
             case "SKUNK" -> SKUNK;
             case "PEACOCK" -> PEACOCK;
             case "GECKO" -> GECKO;
+            case "GUINEA_PIG" -> GUINEA_PIG;
             default -> COMMON;
         };
         ThreadLocalRandom r = ThreadLocalRandom.current();
@@ -218,6 +220,7 @@ public final class PetNames {
             case "SKUNK" -> "*raises tail politely* Don't worry, I only spray code smells.";
             case "PEACOCK" -> "*fans out a hundred eyes* All eyes on your diff! Very pretty, but one of these spots is a bug.";
             case "GECKO" -> "*licks own eyeball* Sorry, had something in it. I'll stick around, walls are my thing.";
+            case "GUINEA_PIG" -> "*wheek wheek!* Was that the fridge? No? Then I'll just popcorn over this green build.";
             default -> "Hello!";
         };
     }
