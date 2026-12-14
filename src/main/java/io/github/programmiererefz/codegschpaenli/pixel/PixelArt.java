@@ -71,6 +71,7 @@ public final class PixelArt {
             case "PIXEL_DRAGON" -> PixelDragon.SHEET;
             case "PIXEL_BADGER" -> PixelBadger.SHEET;
             case "PIXEL_PANDA" -> PixelPanda.SHEET;
+            case "PIXEL_RACCOON" -> PixelRaccoon.SHEET;
             default -> null;
         };
     }
@@ -281,5 +282,9 @@ public final class PixelArt {
 
     public static List<Palette> pandaPalettes() {
         return PixelPanda.palettes();
+    }
+
+    public static List<Palette> raccoonPalettes() {
+        return PixelRaccoon.palettes();
     }
 }
