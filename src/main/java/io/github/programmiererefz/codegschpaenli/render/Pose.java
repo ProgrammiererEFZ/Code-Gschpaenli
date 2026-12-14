@@ -4,7 +4,7 @@
 
 package io.github.programmiererefz.codegschpaenli.render;
 
-/** What the pet's body is doing; selects the rig layout used by {@link PetRenderer}. */
+/** What the pet's body is doing; selects the animation a pet's sprite sheet plays. */
 public enum Pose {
     STAND, WALK, RUN, SIT, SLEEP, JUMP, FALL, HELD, CLIMB, CLIMB_DOWN
 }

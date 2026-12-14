@@ -24,7 +24,7 @@ class WorldTest {
     @Test
     void droppedPetLandsOnTheFloorAndStaysInsideTheWindow() {
         World world = newWorld();
-        Pet pet = world.addPet("p1", PetKind.CAT, PetKind.CAT.palettes().getFirst(), "Mimi");
+        Pet pet = world.addPet("p1", PetKind.PIXEL_CAT, PetKind.PIXEL_CAT.palettes().getFirst(), "Mimi");
 
         for (int i = 0; i < 30 * 5; i++) world.tick(1.0 / 30); // five simulated seconds at 30 fps
 
@@ -48,7 +48,7 @@ class WorldTest {
         Set<String> landedOn = new HashSet<>();
         int climbing = 0;
         for (int i = 0; i < 200; i++) {
-            Pet pet = world.addPet("p" + i, PetKind.CAT, PetKind.CAT.palettes().getFirst(), "Mimi");
+            Pet pet = world.addPet("p" + i, PetKind.PIXEL_CAT, PetKind.PIXEL_CAT.palettes().getFirst(), "Mimi");
             world.tick(1.0 / 30);
             assertTrue(pet.x >= 0 && pet.x <= world.width(), "pet outside the window: x=" + pet.x);
             assertTrue(pet.y >= 0 && pet.y <= world.height(), "pet outside the window: y=" + pet.y);
@@ -72,7 +72,7 @@ class WorldTest {
     @Test
     void removedPetIsGone() {
         World world = newWorld();
-        world.addPet("p1", PetKind.DOG, PetKind.DOG.palettes().getFirst(), "Rex");
+        world.addPet("p1", PetKind.PIXEL_DOG, PetKind.PIXEL_DOG.palettes().getFirst(), "Rex");
         world.removePet("p1");
         assertTrue(world.pets().isEmpty());
     }

@@ -64,7 +64,6 @@ public final class PetsConfigurable implements Configurable {
     private JBCheckBox visitorsEnabled;
     private JSpinner visitorsMin;
     private JSpinner visitorsMax;
-    private JBCheckBox visitorsCartoon;
     private JBCheckBox visitorsPixel;
     private JBCheckBox visitorsCustom;
     private Runnable syncVisitorUi = () -> {
@@ -107,7 +106,6 @@ public final class PetsConfigurable implements Configurable {
         visitorsMax.addChangeListener(e -> {
             if ((int) visitorsMax.getValue() < (int) visitorsMin.getValue()) visitorsMin.setValue(visitorsMax.getValue());
         });
-        visitorsCartoon = new JBCheckBox("Cartoon pets");
         visitorsPixel = new JBCheckBox("Pixel-art pets");
         visitorsCustom = new JBCheckBox("Custom pets");
         JPanel visitorRange = new JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, JBUI.scale(4), 0));
@@ -119,7 +117,6 @@ public final class PetsConfigurable implements Configurable {
         JPanel visitorKinds = new JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, JBUI.scale(4), 0));
         visitorKinds.add(new JBLabel("Visitors can be:"));
         visitorKinds.add(visitorsPixel);
-        visitorKinds.add(visitorsCartoon);
         visitorKinds.add(visitorsCustom);
         syncVisitorUi = () -> {
             boolean on = visitorsEnabled.isSelected();
@@ -144,7 +141,6 @@ public final class PetsConfigurable implements Configurable {
                 }
                 String style = switch (kind.group()) {
                     case PIXEL -> "";
-                    case CARTOON -> ", cartoon";
                     case CUSTOM -> ", custom";
                 };
                 append(p.name + "  (" + p.palette().name() + " " + kind.displayName() + style + ")");
@@ -373,7 +369,6 @@ public final class PetsConfigurable implements Configurable {
         s.visitorsEnabled = visitorsEnabled.isSelected();
         s.visitorsMin = (int) visitorsMin.getValue();
         s.visitorsMax = (int) visitorsMax.getValue();
-        s.visitorsCartoon = visitorsCartoon.isSelected();
         s.visitorsPixel = visitorsPixel.isSelected();
         s.visitorsCustom = visitorsCustom.isSelected();
         List<PetsSettings.PetEntry> pets = new ArrayList<>();
@@ -400,7 +395,6 @@ public final class PetsConfigurable implements Configurable {
                 || cur.visitorsEnabled != ui.visitorsEnabled
                 || cur.visitorsMin != ui.visitorsMin
                 || cur.visitorsMax != ui.visitorsMax
-                || cur.visitorsCartoon != ui.visitorsCartoon
                 || cur.visitorsPixel != ui.visitorsPixel
                 || cur.visitorsCustom != ui.visitorsCustom
                 || !ids(cur.pets).equals(ids(ui.pets));
@@ -435,7 +429,6 @@ public final class PetsConfigurable implements Configurable {
         visitorsEnabled.setSelected(s.visitorsEnabled);
         visitorsMin.setValue(Math.max(0, Math.min(20, s.visitorsMin)));
         visitorsMax.setValue(Math.max(0, Math.min(20, Math.max(s.visitorsMin, s.visitorsMax))));
-        visitorsCartoon.setSelected(s.visitorsCartoon);
         visitorsPixel.setSelected(s.visitorsPixel);
         visitorsCustom.setSelected(s.visitorsCustom);
         syncVisitorUi.run();

@@ -15,7 +15,7 @@ public final class PixelArt {
     private PixelArt() {
     }
 
-    /** The sprite sheet of a pixel-art or custom species, or null for cartoon species. */
+    /** The sprite sheet of a built-in pixel-art or custom species. */
     public static PixelSheet sheet(PetKind kind) {
         if (kind.customSheet() != null) return kind.customSheet();
         return switch (kind.name()) {

@@ -96,9 +96,9 @@ final class PerfProbe {
             new Phase("6 pets, 30 fps", 6, 33),
             new Phase("6 pets, 60 fps", 6, 16));
 
-    /** Half cartoon (vector), half pixel art. */
-    private static final PetKind[] KINDS = {PetKind.CAT, PetKind.PIXEL_CAT, PetKind.DOG, PetKind.PIXEL_DUCK, PetKind.FOX,
-            PetKind.PIXEL_FROG};
+    /** One species per benchmark pet. */
+    private static final PetKind[] KINDS = {PetKind.PIXEL_CAT, PetKind.PIXEL_DOG, PetKind.PIXEL_DUCK, PetKind.PIXEL_FOX,
+            PetKind.PIXEL_FROG, PetKind.PIXEL_ELEPHANT};
 
     private static final com.sun.management.ThreadMXBean THREADS =
             (com.sun.management.ThreadMXBean) ManagementFactory.getThreadMXBean();

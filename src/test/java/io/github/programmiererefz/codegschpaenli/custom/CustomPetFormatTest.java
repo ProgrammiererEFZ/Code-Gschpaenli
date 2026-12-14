@@ -75,7 +75,6 @@ class CustomPetFormatTest {
         assertEquals("custom:test-blob", k.name());
         assertEquals("Test Blob", k.displayName());
         assertEquals(PetKind.Group.CUSTOM, k.group());
-        assertTrue(k.isPixel());
         PixelSheet sheet = PixelArt.sheet(k);
         assertSame(k.customSheet(), sheet);
         assertEquals(8, sheet.width());
@@ -177,7 +176,7 @@ class CustomPetFormatTest {
         }
         assertSame(PetKind.PIXEL_CAT, PetKind.parse("custom:test-blob"), "a missing custom pet shows as a pixel cat");
         assertSame(PetKind.PIXEL_OWL, PetKind.parse("PIXEL_OWL"));
-        assertSame(PetKind.CAT, PetKind.parse("no such pet"));
+        assertSame(PetKind.PIXEL_CAT, PetKind.parse("no such pet"));
     }
 
     /** The template file and the example in the guide must stay importable. */
