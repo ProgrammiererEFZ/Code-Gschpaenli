@@ -30,7 +30,7 @@ class PetCommandsTest {
     }
 
     private static Pet landedPet(World world, String id) {
-        Pet p = world.addPet(id, PetKind.CAT, PetKind.CAT.palettes().getFirst(), "Mimi");
+        Pet p = world.addPet(id, PetKind.PIXEL_CAT, PetKind.PIXEL_CAT.palettes().getFirst(), "Mimi");
         run(world, 3);
         assertNotNull(p.surface, "pet should have landed");
         return p;
@@ -116,7 +116,7 @@ class PetCommandsTest {
     @Test
     void visitorPickedUpOnItsWayOutStays() {
         World world = newWorld();
-        Pet v = world.addVisitor("v1", PetKind.DOG, PetKind.DOG.palettes().getFirst(), "Rex");
+        Pet v = world.addVisitor("v1", PetKind.PIXEL_DOG, PetKind.PIXEL_DOG.palettes().getFirst(), "Rex");
         run(world, 3);
         world.sendAway(v);
         world.grab(v);
@@ -126,7 +126,7 @@ class PetCommandsTest {
     @Test
     void adoptedVisitorNoLongerLeaves() {
         World world = newWorld();
-        Pet v = world.addVisitor("v1", PetKind.DOG, PetKind.DOG.palettes().getFirst(), "Rex");
+        Pet v = world.addVisitor("v1", PetKind.PIXEL_DOG, PetKind.PIXEL_DOG.palettes().getFirst(), "Rex");
         run(world, 3);
         world.sendAway(v);
         run(world, 0.5);

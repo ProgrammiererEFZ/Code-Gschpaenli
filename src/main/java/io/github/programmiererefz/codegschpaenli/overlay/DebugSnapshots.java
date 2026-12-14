@@ -41,7 +41,7 @@ final class DebugSnapshots {
     private int shots;
 
     /**
-     * Adds a handful of pets so all species can be inspected. With {@code -Dcodegschpaenli.debug.kinds=KOALA,PIXEL_OWL,...}
+     * Adds a handful of pets so all species can be inspected. With {@code -Dcodegschpaenli.debug.kinds=PIXEL_KOALA,PIXEL_OWL,...}
      * the adopted pets are replaced by exactly those species (first colour variant), random visitors and
      * name tags are switched off, and after a few seconds the pets are spread evenly over the walkable surfaces, for a
      * controlled scene (e.g. screenshots). {@code -Dcodegschpaenli.debug.windowSize=1280x800} also resizes each project
@@ -74,7 +74,6 @@ final class DebugSnapshots {
         s.getState().visitorsEnabled = true;
         s.getState().visitorsMin = 3;
         s.getState().visitorsMax = 4;
-        s.getState().visitorsCartoon = false;
         s.getState().visitorsPixel = true;
     }
 

@@ -49,7 +49,7 @@ public final class PetsSettings implements PersistentStateComponent<PetsSettings
     @Tag("pet")
     public static final class PetEntry {
         public String id = UUID.randomUUID().toString();
-        public String kind = PetKind.CAT.name();
+        public String kind = PetKind.PIXEL_CAT.name();
         public String color = "";
         public String name = "";
 
@@ -103,7 +103,6 @@ public final class PetsSettings implements PersistentStateComponent<PetsSettings
         public boolean visitorsEnabled = true;
         public int visitorsMin = 1;
         public int visitorsMax = 3;
-        public boolean visitorsCartoon = true;
         public boolean visitorsPixel = true;
         /** Imported pets (see {@code CustomPets}) may visit too. */
         public boolean visitorsCustom = true;
