@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-14
+
 ### Added
 
 - 20 more pixel-art species: badger (digs and flicks dirt behind it), panda (chews bamboo), raccoon, tiger cub,
@@ -15,6 +17,11 @@
 
 - The pixel-art gallery image shows all 70 pixel-art species.
 - Pet names: replaced names taken from films, TV, games, books and brands, and every species now has its own names.
+
+### Removed
+
+- The cartoon pets: Code Gschpänli is now all pixel art. Adopted cartoon pets turn into the pixel-art pet of the same
+  species; a cartoon pig or sheep, which has no pixel-art version, becomes a pixel cat.
 
 ## [0.1.4] - 2026-11-17
 
@@ -80,7 +87,8 @@
 - Throwing a ball while the previous one was still around could show both balls at once when the animation was
   paused, e.g. because the Find Action popup had focus.
 
-[Unreleased]: https://github.com/ProgrammiererEFZ/code-gschpaenli/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/ProgrammiererEFZ/code-gschpaenli/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/ProgrammiererEFZ/code-gschpaenli/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/ProgrammiererEFZ/code-gschpaenli/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/ProgrammiererEFZ/code-gschpaenli/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/ProgrammiererEFZ/code-gschpaenli/commits/v0.1.2
