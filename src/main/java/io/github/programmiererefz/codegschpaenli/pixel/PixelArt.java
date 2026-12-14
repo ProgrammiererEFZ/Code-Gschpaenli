@@ -75,6 +75,7 @@ public final class PixelArt {
             case "PIXEL_TIGER" -> PixelTiger.SHEET;
             case "PIXEL_GIRAFFE" -> PixelGiraffe.SHEET;
             case "PIXEL_SKUNK" -> PixelSkunk.SHEET;
+            case "PIXEL_PEACOCK" -> PixelPeacock.SHEET;
             default -> null;
         };
     }
@@ -301,5 +302,9 @@ public final class PixelArt {
 
     public static List<Palette> skunkPalettes() {
         return PixelSkunk.palettes();
+    }
+
+    public static List<Palette> peacockPalettes() {
+        return PixelPeacock.palettes();
     }
 }

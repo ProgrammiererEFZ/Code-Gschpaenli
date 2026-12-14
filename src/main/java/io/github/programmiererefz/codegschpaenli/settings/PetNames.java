@@ -76,6 +76,7 @@ public final class PetNames {
     private static final List<String> TIGER = List.of("Stripes", "Raja", "Tora", "Saffron", "Rumble", "Bengal", "Paws");
     private static final List<String> GIRAFFE = List.of("Twiga", "Stretch", "Acacia", "Lanky", "Ossie", "Savanna", "Highness");
     private static final List<String> SKUNK = List.of("Pepper", "Stripe", "Petunia", "Domino", "Whiffy", "Magpie", "Sage");
+    private static final List<String> PEACOCK = List.of("Indigo", "Sapphire", "Jewel", "Strut", "Opal", "Plume", "Argus");
 
     private PetNames() {
     }
@@ -142,6 +143,7 @@ public final class PetNames {
             case "TIGER" -> TIGER;
             case "GIRAFFE" -> GIRAFFE;
             case "SKUNK" -> SKUNK;
+            case "PEACOCK" -> PEACOCK;
             default -> COMMON;
         };
         ThreadLocalRandom r = ThreadLocalRandom.current();
@@ -212,6 +214,7 @@ public final class PetNames {
             case "TIGER" -> "*pounces on the cursor* Grrr... rawr! Every bug in this file has earned its stripes.";
             case "GIRAFFE" -> "*peeks over your monitor* Hi from up here! I can see the whole call stack.";
             case "SKUNK" -> "*raises tail politely* Don't worry, I only spray code smells.";
+            case "PEACOCK" -> "*fans out a hundred eyes* All eyes on your diff! Very pretty, but one of these spots is a bug.";
             default -> "Hello!";
         };
     }
