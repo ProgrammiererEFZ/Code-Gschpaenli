@@ -85,6 +85,7 @@ public final class PetNames {
     private static final List<String> CROCODILE = List.of("Snappy", "Chomp", "Bask", "Mangrove", "Nilo", "Toothy", "Bayou");
     private static final List<String> SWAN = List.of("Odette", "Cygnus", "Pen", "Lohengrin", "Swanky", "Lakeside", "Feathers");
     private static final List<String> RAVEN = List.of("Huginn", "Muninn", "Corvin", "Edgar", "Onyx", "Trinket", "Cawmit");
+    private static final List<String> MONKEY = List.of("Cappuccino", "Chico", "Tufty", "Plantain", "Bongo", "Kiki", "Monkeypatch");
 
     private PetNames() {
     }
@@ -160,6 +161,7 @@ public final class PetNames {
             case "CROCODILE" -> CROCODILE;
             case "SWAN" -> SWAN;
             case "RAVEN" -> RAVEN;
+            case "MONKEY" -> MONKEY;
             default -> COMMON;
         };
         ThreadLocalRandom r = ThreadLocalRandom.current();
@@ -239,6 +241,7 @@ public final class PetNames {
             case "CROCODILE" -> "*opens a mouth full of tiny teeth* Just sunbathing! I only snap at bugs.";
             case "SWAN" -> "*glides in* Serene on the surface, paddling like mad underneath. Just like this sprint.";
             case "RAVEN" -> "*tilts head* Caw! I found something shiny in your stack trace. Mine now.";
+            case "MONKEY" -> "*hangs from the tab bar by its tail* Ooh-ooh! Toss me a banana and I'll monkey-patch that for you.";
             default -> "Hello!";
         };
     }
