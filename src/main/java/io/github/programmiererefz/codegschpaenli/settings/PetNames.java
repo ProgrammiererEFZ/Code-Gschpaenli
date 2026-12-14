@@ -73,6 +73,7 @@ public final class PetNames {
     private static final List<String> MOLE = List.of("Digby", "Molly", "Velvet", "Tunnel", "Rummage", "Burrows", "Mound");
     private static final List<String> DRAGON = List.of("Ember", "Sparky", "Cinder", "Scorch", "Pebble", "Kindle", "Smudge");
     private static final List<String> BADGER = List.of("Brock", "Sett", "Grizzle", "Stripe", "Bramble", "Trundle", "Clawdia");
+    private static final List<String> TIGER = List.of("Stripes", "Raja", "Tora", "Saffron", "Rumble", "Bengal", "Paws");
 
     private PetNames() {
     }
@@ -136,6 +137,7 @@ public final class PetNames {
             case "MOLE" -> MOLE;
             case "DRAGON" -> DRAGON;
             case "BADGER" -> BADGER;
+            case "TIGER" -> TIGER;
             default -> COMMON;
         };
         ThreadLocalRandom r = ThreadLocalRandom.current();
@@ -203,6 +205,7 @@ public final class PetNames {
             case "MOLE" -> "*pops out of a mound* Hi! Can't see a thing, but I can smell a bug three files deep.";
             case "DRAGON" -> "*puffs a tiny smoke ring* Rawr! I'm small, but I can still roast your legacy code.";
             case "BADGER" -> "*digs furiously* Don't mind me, just tunnelling to the root cause. It's always deeper than you think.";
+            case "TIGER" -> "*pounces on the cursor* Grrr... rawr! Every bug in this file has earned its stripes.";
             default -> "Hello!";
         };
     }
