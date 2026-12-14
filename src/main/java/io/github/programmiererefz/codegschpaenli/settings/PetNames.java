@@ -72,7 +72,7 @@ public final class PetNames {
     private static final List<String> LEMUR = List.of("Maki", "Katta", "Tamarind", "Baobab", "Ringlet", "Solstice", "Mada");
     private static final List<String> MOLE = List.of("Digby", "Molly", "Velvet", "Tunnel", "Rummage", "Burrows", "Mound");
     private static final List<String> DRAGON = List.of("Ember", "Sparky", "Cinder", "Scorch", "Pebble", "Kindle", "Smudge");
-    private static final List<String> BADGER = List.of("Brock", "Sett", "Grizzle", "Stripe", "Bramble", "Trundle", "Clawdia");
+    private static final List<String> BADGER = List.of("Brock", "Sett", "Grizzle", "Snuffles", "Bramble", "Trundle", "Clawdia");
     private static final List<String> TIGER = List.of("Stripes", "Raja", "Tora", "Saffron", "Rumble", "Bengal", "Paws");
     private static final List<String> GIRAFFE = List.of("Twiga", "Stretch", "Acacia", "Lanky", "Ossie", "Savanna", "Highness");
     private static final List<String> SKUNK = List.of("Pepper", "Stripe", "Petunia", "Domino", "Whiffy", "Magpie", "Sage");
